@@ -1,0 +1,39 @@
+iso,controle,maturidade,esforco,evidencia_ficticia
+5.3,Segregação de funções,1,M,Matriz SoD existe só para o SAP; AD e TI sem revisão
+5.7,Inteligência de ameaças,0,B,Nenhum consumo de inteligência de ameaças
+5.9,Inventário de ativos,2,M,CMDB cobre TI; ativos de OT em planilha desatualizada
+5.13,Rotulagem de informações,1,B,Política existe; rótulos não aplicados nos arquivos
+5.14,Transferência de informações,2,B,Política de transferência e SFTP com fornecedores
+5.15,Controle de acesso,2,M,Política aprovada; exceções frequentes sem registro
+5.16,Gestão de identidade,2,M,AD centralizado; contas de terceiros sem data de expiração
+5.17,Informações de autenticação,2,B,Senha de 10 caracteres; sem gerenciador para contas de serviço
+5.18,Direitos de acesso,1,M,Revisão de acessos anual e incompleta
+5.20,Segurança em contratos com fornecedores,2,B,Cláusula de segurança nos contratos novos
+5.21,Cadeia de suprimentos de TIC,1,M,Sem avaliação de risco de fornecedores de TI
+5.29,Segurança durante disrupção,1,M,Plano de continuidade sem cenário de ransomware
+5.30,Prontidão de TIC para continuidade,1,A,RTO definido para o SAP; nunca testado
+5.35,Revisão independente,2,B,Auditoria interna anual
+6.7,Trabalho remoto,2,B,VPN obrigatória; sem verificação de postura do dispositivo
+8.1,Dispositivos de usuário final,2,M,Imagem padrão nas estações; notebooks de campo fora do domínio
+8.2,Acessos privilegiados,1,A,11 contas Domain Admin; uso diário de conta administrativa
+8.3,Restrição de acesso à informação,2,M,Pastas de rede por departamento
+8.5,Autenticação segura,1,M,MFA só no e-mail; VPN e RDP sem MFA
+8.7,Proteção contra malware,2,M,Antivírus em 95% das estações; sem EDR nos servidores
+8.8,Gestão de vulnerabilidades,1,M,Patch mensal no Windows; firewall e VPN atrasados
+8.9,Gestão de configuração,1,M,Sem baseline de hardening; GPO herdada
+8.10,Exclusão de informações,2,B,Procedimento de descarte de mídia
+8.12,Prevenção de vazamento de dados,0,A,Sem DLP; upload para nuvem pessoal liberado
+8.13,Backup,1,M,Backup diário em NAS no mesmo domínio; sem cópia offline
+8.14,Redundância,1,A,Servidor SAP sem site secundário
+8.15,Registro de logs,1,M,Logs locais com retenção de 7 dias
+8.16,Monitoramento,1,A,Sem SIEM; alertas só do antivírus
+8.19,Instalação de software,1,M,Usuários instalam software; sem allowlist
+8.20,Segurança de redes,2,M,Firewall de borda com regras revisadas
+8.21,Segurança de serviços de rede,2,B,DNS e e-mail com filtro do provedor
+8.22,Segregação de redes,1,A,Rede de OT alcançável a partir da rede corporativa
+8.24,Uso de criptografia,2,B,TLS nos sistemas web; disco não cifrado nos notebooks
+8.25,Ciclo de vida de desenvolvimento seguro,1,B,Pouco desenvolvimento interno
+8.26,Requisitos de segurança de aplicações,1,B,Sem requisitos formais
+8.27,Arquitetura segura,1,A,Sem princípios de arquitetura documentados
+8.29,Testes de segurança,0,M,Nenhum pentest realizado
+8.32,Gestão de mudanças,2,B,Comitê de mudanças semanal para o SAP

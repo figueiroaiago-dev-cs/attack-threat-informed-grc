@@ -1,0 +1,535 @@
+{
+  "name": "Exposição residual: NordMetal (fictícia)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Score = qtd. de atores x (1 - cobertura dos controles ISO 27001 mapeados).",
+  "gradient": {
+    "colors": [
+      "#f7fcf5",
+      "#fec44f",
+      "#cb181d"
+    ],
+    "minValue": 0,
+    "maxValue": 4
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1057",
+      "score": 2.67,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 2.67,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 2.3,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 5.15;5.29;5.30;8.2;8.3;8.7;8.9;8.13;8.14;8.16;8.19 | cobertura 42%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 2.26,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 5.15;5.16;5.18;5.29;5.30;8.2;8.3;8.7;8.9;8.13;8.14;8.16;8.19 | cobertura 44%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 2.0,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 5.15;5.16;5.18;6.7;8.2;8.3;8.7;8.9;8.16;8.19;8.20;8.26 | cobertura 50%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685",
+      "score": 2.0,
+      "comment": "Atores: Akira;INC Ransom;Play;Qilin | ISO: 5.3;5.14;5.15;5.16;5.18;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.21;8.24;8.32 | cobertura 50%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 2.0,
+      "comment": "Atores: Akira;Play;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 2.0,
+      "comment": "Atores: Akira;Play;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1135",
+      "score": 2.0,
+      "comment": "Atores: Akira;INC Ransom;Qilin | ISO: 8.9;8.16;8.19 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 1.71,
+      "comment": "Atores: Akira;INC Ransom;Qilin | ISO: 5.15;8.2;8.7;8.8;8.9;8.16;8.19 | cobertura 43%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 1.67,
+      "comment": "Atores: Akira;INC Ransom;Play | ISO: 8.7;8.8;8.9;8.16;8.20;8.22 | cobertura 44%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1657",
+      "score": 1.67,
+      "comment": "Atores: Akira;INC Ransom;Play | ISO: 5.3;5.15;8.2 | cobertura 44%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1.62,
+      "comment": "Atores: Akira;INC Ransom;Play | ISO: 5.3;5.14;5.15;5.16;5.17;5.18;5.20;8.2;8.3;8.5;8.8;8.9;8.16;8.19;8.20;8.22;8.24;8.25;8.27;8.29;8.32 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1.62,
+      "comment": "Atores: INC Ransom;Play;Qilin | ISO: 5.3;5.7;5.9;5.14;5.15;5.16;5.18;5.35;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.20;8.22;8.26;8.27;8.32 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 1.6,
+      "comment": "Atores: Akira;INC Ransom;Qilin | ISO: 5.15;5.16;5.18;8.2;8.3;8.7;8.9;8.16;8.19;8.26 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 1.59,
+      "comment": "Atores: INC Ransom;Play;Qilin | ISO: 5.3;5.13;5.15;5.16;5.18;6.7;8.2;8.3;8.7;8.9;8.10;8.13;8.14;8.16;8.19;8.20;8.27 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 1.57,
+      "comment": "Atores: Akira;INC Ransom;Qilin | ISO: 5.3;5.14;5.15;5.16;5.18;8.2;8.3;8.5;8.9;8.16;8.19;8.20;8.22;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 1.56,
+      "comment": "Atores: Akira;INC Ransom;Qilin | ISO: 5.3;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.20;8.27;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1.53,
+      "comment": "Atores: Akira;Play;Qilin | ISO: 5.3;5.9;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.20;8.26;8.32 | cobertura 49%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1.33,
+      "comment": "Atores: Play;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 1.33,
+      "comment": "Atores: INC Ransom;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 1.33,
+      "comment": "Atores: INC Ransom;Qilin | ISO: 8.9;8.16;8.19 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480",
+      "score": 1.33,
+      "comment": "Atores: Akira;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.002",
+      "score": 1.33,
+      "comment": "Atores: INC Ransom;Play | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1680",
+      "score": 1.33,
+      "comment": "Atores: INC Ransom;Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1491.001",
+      "score": 1.15,
+      "comment": "Atores: INC Ransom;Qilin | ISO: 5.15;5.29;5.30;8.2;8.3;8.7;8.9;8.13;8.14;8.16;8.19 | cobertura 42%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1.05,
+      "comment": "Atores: INC Ransom;Play | ISO: 5.14;8.7;8.9;8.16;8.19;8.20;8.22 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 1.04,
+      "comment": "Atores: Play;Qilin | ISO: 5.3;5.14;5.15;5.16;5.17;5.18;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.22;8.24;8.27;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 1.04,
+      "comment": "Atores: Play;Qilin | ISO: 5.3;5.14;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.9;8.16;8.19;8.20;8.22;8.26;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685.005",
+      "score": 1.04,
+      "comment": "Atores: Play;Qilin | ISO: 5.3;5.13;5.15;5.16;5.18;6.7;8.1;8.2;8.3;8.7;8.9;8.10;8.13;8.14;8.16;8.19;8.20;8.27 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 1.0,
+      "comment": "Atores: INC Ransom;Qilin | ISO: 5.14;5.15;8.3;8.7;8.9;8.16;8.19;8.20;8.22;8.26 | cobertura 50%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 0.98,
+      "comment": "Atores: Akira;INC Ransom | ISO: 5.3;5.9;5.14;5.15;5.16;5.17;5.18;6.7;8.1;8.2;8.3;8.5;8.8;8.9;8.16;8.19;8.20;8.22;8.32 | cobertura 51%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 0.98,
+      "comment": "Atores: Akira;Play | ISO: 5.9;5.14;5.15;5.16;5.17;6.7;8.2;8.3;8.5;8.8;8.9;8.16;8.19;8.20;8.22 | cobertura 51%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 0.97,
+      "comment": "Atores: Akira;INC Ransom | ISO: 5.14;5.15;6.7;8.3;8.7;8.9;8.16;8.19;8.20;8.22;8.26 | cobertura 52%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1007",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1012",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1049",
+      "score": 0.67,
+      "comment": "Atores: INC Ransom | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074",
+      "score": 0.67,
+      "comment": "Atores: INC Ransom | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.001",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.9;8.16;8.19 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1120",
+      "score": 0.67,
+      "comment": "Atores: INC Ransom | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 0.67,
+      "comment": "Atores: INC Ransom | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480.002",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 0.67,
+      "comment": "Atores: Play | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1529",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 0.67,
+      "comment": "Atores: Akira | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 0.67,
+      "comment": "Atores: Play | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1652",
+      "score": 0.67,
+      "comment": "Atores: INC Ransom | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1673",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1678",
+      "score": 0.67,
+      "comment": "Atores: Qilin | ISO: 8.15;8.16 | cobertura 33%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 0.58,
+      "comment": "Atores: Play | ISO: 8.7;8.9;8.16;8.26 | cobertura 42%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 0.58,
+      "comment": "Atores: Qilin | ISO: 5.15;8.2;8.9;8.19 | cobertura 42%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1482",
+      "score": 0.57,
+      "comment": "Atores: Akira | ISO: 5.14;8.8;8.9;8.19;8.20;8.22;8.27 | cobertura 43%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.003",
+      "score": 0.56,
+      "comment": "Atores: Play | ISO: 5.3;5.15;5.16;5.18;5.20;8.2;8.3;8.5;8.9;8.16;8.24;8.25;8.27;8.29;8.32 | cobertura 44%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1222",
+      "score": 0.56,
+      "comment": "Atores: Qilin | ISO: 5.3;5.13;5.15;5.16;5.18;8.2;8.3;8.5;8.9;8.16;8.19;8.32 | cobertura 44%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1484.001",
+      "score": 0.55,
+      "comment": "Atores: Qilin | ISO: 5.3;5.14;5.15;5.16;5.18;8.2;8.3;8.5;8.8;8.9;8.16;8.19;8.22;8.32 | cobertura 45%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.002",
+      "score": 0.55,
+      "comment": "Atores: Qilin | ISO: 5.3;5.15;5.16;5.18;8.2;8.3;8.5;8.8;8.9;8.16;8.32 | cobertura 45%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 0.54,
+      "comment": "Atores: Play | ISO: 5.13;5.14;5.15;5.16;5.18;5.21;6.7;8.2;8.3;8.7;8.9;8.12;8.16;8.19;8.20;8.22;8.24;8.26;8.27 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 0.54,
+      "comment": "Atores: Qilin | ISO: 5.3;5.9;5.15;5.16;5.18;8.2;8.3;8.5;8.8;8.9;8.16;8.19;8.32 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 0.54,
+      "comment": "Atores: Qilin | ISO: 5.14;8.7;8.8;8.9;8.16;8.19;8.20;8.22 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 0.54,
+      "comment": "Atores: Qilin | ISO: 5.14;8.7;8.9;8.16;8.19;8.20;8.22;8.26 | cobertura 46%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.004",
+      "score": 0.53,
+      "comment": "Atores: Qilin | ISO: 5.15;5.16;5.18;8.2;8.3;8.7;8.9;8.16;8.19;8.26 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213.002",
+      "score": 0.53,
+      "comment": "Atores: Akira | ISO: 5.3;5.9;5.13;5.14;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.8;8.9;8.12;8.16;8.19;8.20;8.22;8.24;8.32 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1537",
+      "score": 0.53,
+      "comment": "Atores: INC Ransom | ISO: 5.3;5.13;5.14;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.9;8.16;8.19;8.20;8.22;8.26;8.32 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 0.53,
+      "comment": "Atores: INC Ransom | ISO: 5.3;5.15;5.16;5.18;8.2;8.3;8.5;8.7;8.9;8.16;8.19;8.32 | cobertura 47%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.001",
+      "score": 0.52,
+      "comment": "Atores: Akira | ISO: 5.15;8.3;8.7;8.8;8.9;8.16;8.19 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 0.52,
+      "comment": "Atores: INC Ransom | ISO: 5.9;5.14;8.7;8.8;8.9;8.16;8.19;8.20;8.22 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.001",
+      "score": 0.52,
+      "comment": "Atores: Qilin | ISO: 5.15;8.2;8.7;8.8;8.16;8.20;8.22 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 0.52,
+      "comment": "Atores: INC Ransom | ISO: 5.14;8.7;8.9;8.16;8.19;8.20;8.21;8.22;8.27 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "score": 0.52,
+      "comment": "Atores: Qilin | ISO: 5.14;8.7;8.9;8.16;8.19;8.20;8.21;8.22;8.27 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1134",
+      "score": 0.52,
+      "comment": "Atores: Qilin | ISO: 5.3;5.15;5.16;5.18;8.2;8.3;8.5;8.9;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.004",
+      "score": 0.52,
+      "comment": "Atores: Qilin | ISO: 5.3;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.7;8.9;8.16;8.19;8.20;8.26;8.27;8.32 | cobertura 48%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543",
+      "score": 0.51,
+      "comment": "Atores: Akira | ISO: 5.3;5.15;5.16;5.18;6.7;8.2;8.3;8.5;8.7;8.8;8.9;8.16;8.19;8.20;8.32 | cobertura 49%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1030",
+      "score": 0.5,
+      "comment": "Atores: Play | ISO: 5.14;8.7;8.9;8.16;8.20;8.22 | cobertura 50%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 0.5,
+      "comment": "Atores: Play | ISO: 5.3;5.15;5.16;5.17;5.18;6.7;8.2;8.3;8.5;8.9;8.16;8.32 | cobertura 50%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 0.49,
+      "comment": "Atores: Qilin | ISO: 5.3;5.9;5.15;5.16;5.17;5.18;6.7;8.2;8.3;8.5;8.8;8.9;8.16;8.20;8.32 | cobertura 51%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558",
+      "score": 0.49,
+      "comment": "Atores: Akira | ISO: 5.3;5.13;5.15;5.16;5.17;5.18;6.7;8.1;8.2;8.3;8.5;8.7;8.9;8.10;8.16;8.19;8.20;8.27;8.32 | cobertura 51%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1688",
+      "score": 0.49,
+      "comment": "Atores: Qilin | ISO: 5.3;5.14;5.15;5.16;5.18;8.2;8.3;8.5;8.9;8.19;8.21;8.24;8.32 | cobertura 51%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219.002",
+      "score": 0.48,
+      "comment": "Atores: Qilin | ISO: 5.14;5.15;6.7;8.3;8.7;8.9;8.16;8.19;8.20;8.22;8.26 | cobertura 52%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 0.48,
+      "comment": "Atores: INC Ransom | ISO: 5.14;5.16;8.7;8.8;8.9;8.16;8.20;8.21;8.22 | cobertura 52%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 0.48,
+      "comment": "Atores: Qilin | ISO: 5.14;5.16;8.7;8.8;8.9;8.16;8.20;8.21;8.22 | cobertura 52%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1654",
+      "score": 0.48,
+      "comment": "Atores: Akira | ISO: 5.14;5.15;5.16;5.18;8.2;8.3;8.22 | cobertura 52%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 0.46,
+      "comment": "Atores: Qilin | ISO: 5.14;5.16;8.7;8.9;8.16;8.20;8.21;8.22 | cobertura 54%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 0.42,
+      "comment": "Atores: Akira | ISO: 5.14;6.7;8.20;8.22 | cobertura 58%",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.013",
+      "score": 0.33,
+      "comment": "Atores: Qilin | ISO: 8.7 | cobertura 67%",
+      "enabled": true
+    }
+  ],
+  "legendItems": [],
+  "showTacticRowBackground": true,
+  "selectSubtechniquesWithParent": false
+}

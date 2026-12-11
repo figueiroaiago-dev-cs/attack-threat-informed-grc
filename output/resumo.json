@@ -1,0 +1,21 @@
+{
+  "tecnicas": 85,
+  "por_origem": {
+    "sem mitigação preventiva: só detecção": 24,
+    "direto": 53,
+    "via ID antigo": 3,
+    "via técnica-mãe": 5
+  },
+  "controles_nist": 85,
+  "controles_iso": 38,
+  "nist_sem_ponte_iso": [],
+  "cobertura_media_pct": 43,
+  "tecnicas_4_atores": [
+    "T1057 Process Discovery",
+    "T1083 File and Directory Discovery",
+    "T1486 Data Encrypted for Impact",
+    "T1490 Inhibit System Recovery",
+    "T1059.003 Windows Command Shell",
+    "T1685 Disable or Modify Tools"
+  ]
+}

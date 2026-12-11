@@ -1,0 +1,16 @@
+{
+  "nome": "Ransomware contra indústria (Brasil e global), 2025-2026",
+  "versao_attack": "20.1",
+  "justificativa": "Qilin, Akira, Play e INC Ransom somaram cerca de 40% da atividade de ransomware contra organizações industriais no 3º tri de 2025 (Dragos). Akira foi apontado como um dos principais vetores dos incidentes no Brasil no 1º tri de 2025, concentrados em manufatura de alimentos e bebidas (SOCRadar). Qilin responde por cerca de 30% das vítimas de ransomware na América Latina (SOCRadar).",
+  "fontes": [
+    "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2025",
+    "https://socradar.io/blog/top-cyber-threat-actors-targeting-brazil/",
+    "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2025"
+  ],
+  "atores": {
+    "Qilin": {"ids": ["S1242"], "observacao": "No ATT&CK, Qilin existe como software (S1242), sem grupo próprio."},
+    "Akira": {"ids": ["G1024", "S1129", "S1194"], "observacao": "Grupo + duas versões do ransomware."},
+    "Play": {"ids": ["G1040", "S1162"], "observacao": "Grupo + Playcrypt."},
+    "INC Ransom": {"ids": ["G1032", "S1139"], "observacao": "Grupo + INC Ransomware."}
+  }
+}
